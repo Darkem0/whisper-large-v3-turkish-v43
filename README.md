@@ -5,6 +5,8 @@
   <p><a href="https://huggingface.co/darkem0/whisper-large-v3-turkish-v43">Hugging Face</a> · <a href="docs/BENCHMARK.md">Evaluation</a> · <a href="docs/HARDWARE.md">Hardware</a> · <a href="docs/integrations/README.md">Integrations</a> · <a href="https://www.linkedin.com/in/emre-aslan-626584223/">Emre Aslan</a></p>
 </div>
 
+**On FLEURS Turkish, V43 scored 20.5% lower WER than Balbal-v2**, with both models rescored using Balbal’s published normalizer on the same 743 clips.
+
 ## Highlights
 
 | Turkish μ-Bench WER | Turkish μ-Bench CER | FLEURS Turkish WER |

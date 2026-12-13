@@ -25,6 +25,8 @@ tags:
 
 V43 is a Turkish speech-to-text checkpoint for local dictation, subtitles, and batch transcription. This release combines V43 step 1800 with a 150-step formatting adaptation. It uses the standard Whisper Large-v3 architecture with 32 encoder layers, 32 decoder layers, 128 mel bins, and FP16 Safetensors weights.
 
+**On FLEURS Turkish, V43 scored 20.5% lower WER than Balbal-v2**, with both models rescored using Balbal’s published normalizer on the same 743 clips.
+
 ## Highlights
 
 - **16.434% WER / 5.689% CER** on 846 Turkish μ-Bench clips.
