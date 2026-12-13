@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "expected": "Yapıları kazıyarak ya da duvar yazısı yazarak onlara saygısızlık etmeyin.",
+  "response": {
+    "text": "Yapıları kazıyarak ya da duvar yazısı yazarak onlara saygısızlık etmeyin."
+  },
+  "method": "FastAPI TestClient, real Transformers inference"
+}

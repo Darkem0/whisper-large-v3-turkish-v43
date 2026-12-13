@@ -1,0 +1,58 @@
+{
+  "model": "v43",
+  "device": "NVIDIA GeForce RTX 4070 SUPER",
+  "audio_seconds": 540.0,
+  "input_sha256": "ebfde514007fc6ff9e149d8bd4f50780407de24006b72d3b3ee0f7782b6f190a",
+  "torch": "2.14.0+cu130",
+  "transformers": "4.57.6",
+  "cuda": "13.0",
+  "dtype": "float16",
+  "beams": 1,
+  "scope": "two warm runs; FFmpeg decoding and pipeline included; no diarization",
+  "profiles": [
+    {
+      "mode": "sequential",
+      "settings": {},
+      "seconds": [
+        18.94097391300602,
+        59.08202567600529
+      ],
+      "rtfx": 13.84,
+      "peak_vram_mib": 3230.9,
+      "output_words": 765,
+      "segments": 74
+    },
+    {
+      "mode": "chunked",
+      "settings": {
+        "chunk_length_s": 30,
+        "stride_length_s": 5,
+        "batch_size": 4
+      },
+      "seconds": [
+        12.663510134007083,
+        13.175318358000368
+      ],
+      "rtfx": 41.8,
+      "peak_vram_mib": 3997.0,
+      "output_words": 791,
+      "segments": 8
+    },
+    {
+      "mode": "chunked",
+      "settings": {
+        "chunk_length_s": 30,
+        "stride_length_s": 5,
+        "batch_size": 8
+      },
+      "seconds": [
+        10.503522805025568,
+        10.147650995000731
+      ],
+      "rtfx": 52.3,
+      "peak_vram_mib": 5081.5,
+      "output_words": 791,
+      "segments": 8
+    }
+  ]
+}

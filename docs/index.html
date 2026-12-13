@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whisper Large-v3 Turkish · V43</title>
+<meta name="description" content="Whisper Large-v3 fine-tuned for Turkish speech-to-text. V43 weights, audio sample, benchmarks and local integrations.">
+<meta property="og:title" content="Whisper Large-v3 Turkish · V43">
+<meta property="og:image" content="https://darkem0.github.io/whisper-large-v3-turkish-v43/assets/whisper-large-v3-tr.png">
+<link rel="canonical" href="https://darkem0.github.io/whisper-large-v3-turkish-v43/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Whisper Large-v3 Turkish V43",
+  "applicationCategory": "MultimediaApplication",
+  "inLanguage": "tr",
+  "operatingSystem": "Linux, Windows, macOS",
+  "softwareVersion": "v43-format-rc1",
+  "url": "https://darkem0.github.io/whisper-large-v3-turkish-v43/",
+  "downloadUrl": "https://huggingface.co/darkem0/whisper-large-v3-turkish-v43",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "author": {"@type": "Person", "name": "Emre Aslan", "sameAs": "https://www.linkedin.com/in/emre-aslan-626584223/"},
+  "sameAs": ["https://github.com/Darkem0/whisper-large-v3-turkish-v43"]
+}
+</script>
+<style>
+:root{color-scheme:dark;background:#10182a;color:#edf4ff;font:17px/1.55 system-ui}
+body{max-width:900px;margin:3rem auto;padding:0 1rem}
+a{color:#87ddf9}img,audio{width:100%;max-width:100%;border-radius:12px}
+img{height:auto}nav{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem}
+section{margin:2rem 0}h1{line-height:1.1}
+</style>
+</head>
+<body>
+<header>
+<h1>Whisper Large-v3 Turkish · V43</h1>
+<p>Turkish speech-to-text for local dictation, subtitles, and batch transcription.</p>
+<nav aria-label="Project">
+<a href="https://huggingface.co/darkem0/whisper-large-v3-turkish-v43">Hugging Face</a>
+<a href="https://github.com/Darkem0/whisper-large-v3-turkish-v43">GitHub</a>
+<a href="https://github.com/Darkem0/whisper-large-v3-turkish-v43/blob/main/docs/BENCHMARK.md">Benchmarks</a>
+<a href="https://github.com/Darkem0/whisper-large-v3-turkish-v43/tree/main/docs/integrations">Integrations</a>
+</nav>
+<img src="assets/whisper-large-v3-tr.png" alt="Whisper Large-v3 Turkish V43 cover">
+</header>
+<main>
+<section>
+<h2>Turkish audio sample</h2>
+<audio controls preload="metadata" src="assets/sample_tr.wav"></audio>
+<p lang="tr">Yapıları kazıyarak ya da duvar yazısı yazarak onlara saygısızlık etmeyin.</p>
+<p><a href="https://github.com/Darkem0/whisper-large-v3-turkish-v43/blob/main/demo/ATTRIBUTION.md">Sample attribution</a></p>
+</section>
+<section>
+<h2>Turkish accuracy</h2>
+<img src="assets/v43-accuracy.png" alt="Turkish mu-Bench WER and CER for V43, MedSTT and V41">
+<p>Local Turkish v7 results on 846 clips from 50 conversations. See the benchmark report for scoring and checkpoint details.</p>
+</section>
+<section>
+<h2>Long-audio throughput</h2>
+<img src="assets/v43-throughput.png" alt="Whisper throughput by hardware, model and workload">
+<p>V43 transcribed a nine-minute Turkish test input in 3.91 seconds on an RTX 5070 Ti using standard Transformers FP16 and SDPA. <a href="https://github.com/Darkem0/whisper-large-v3-turkish-v43/blob/main/docs/HARDWARE.md">Settings, VRAM, and reference benchmarks</a></p>
+</section>
+</main>
+<footer><a href="https://www.linkedin.com/in/emre-aslan-626584223/">Emre Aslan · LinkedIn</a> · <a href="llms.txt">LLM guide</a> · <a href="llms-full.txt">Full model reference</a></footer>
+</body>
+</html>

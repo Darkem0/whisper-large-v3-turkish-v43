@@ -1,0 +1,31 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "seconds": 540.0,
+  "profiles": [
+    {
+      "batch": 8,
+      "elapsed_s": [
+        6.420197972009191,
+        6.257660442002816,
+        6.260946594993584
+      ],
+      "rtfx": 86.24893884764934,
+      "output_words": 755,
+      "peak_vram_mib": 5086.52490234375
+    },
+    {
+      "batch": 12,
+      "elapsed_s": [
+        5.3633122089959215,
+        5.36285622100695,
+        5.350070351007162
+      ],
+      "rtfx": 100.69261187438799,
+      "output_words": 755,
+      "peak_vram_mib": 6097.88671875
+    }
+  ],
+  "scope": "warm; FFmpeg and pipeline included; no diarization or timestamps",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0"
+}

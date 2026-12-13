@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "whisper-tr-v43": {
+      "command": "/absolute/path/to/venv/bin/python",
+      "args": ["/absolute/path/to/docs/integrations/mcp-stt-server.py"],
+      "env": {
+        "WHISPER_AUDIO_DIR": "/absolute/path/to/allowed/audio",
+        "WHISPER_API_BASE": "http://127.0.0.1:8000/v1"
+      }
+    }
+  }
+}

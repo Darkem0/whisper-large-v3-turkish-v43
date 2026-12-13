@@ -1,0 +1,5 @@
+transformers==4.57.6
+fastapi==0.115.14
+uvicorn==0.34.3
+python-multipart==0.0.22
+faster-whisper==1.2.1

@@ -1,0 +1,15 @@
+{
+  "silence_nonempty": 0,
+  "silence_n": 8,
+  "noise_nonempty": 0,
+  "noise_n": 12,
+  "long_input_sec": 132.4234375,
+  "long_words": 211,
+  "max_ngram_repeat": 2,
+  "long_word_loop": false,
+  "gpu_elapsed_seconds": 8.763315414005774,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "single_batch_exact": 12,
+  "tested": 12,
+  "pass": true
+}

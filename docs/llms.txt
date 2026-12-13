@@ -1,0 +1,11 @@
+# Whisper Large-v3 Turkish · V43
+
+> Turkish automatic speech recognition for local transcription. Apache-2.0. Whisper Large-v3, 32 encoder and 32 decoder layers. Formatting fine-tune, FP16 Safetensors.
+
+- [Model card](https://huggingface.co/darkem0/whisper-large-v3-turkish-v43)
+- [GitHub repository](https://github.com/Darkem0/whisper-large-v3-turkish-v43)
+- [Benchmark protocol](https://github.com/Darkem0/whisper-large-v3-turkish-v43/blob/main/docs/BENCHMARK.md)
+- [Integration recipes](https://github.com/Darkem0/whisper-large-v3-turkish-v43/tree/main/docs/integrations)
+- [Complete text](https://darkem0.github.io/whisper-large-v3-turkish-v43/llms-full.txt)
+
+Maintainer: Emre Aslan · https://www.linkedin.com/in/emre-aslan-626584223/

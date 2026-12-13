@@ -1,0 +1,44 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "torch": "2.14.0+cu130",
+  "transformers": "4.57.6",
+  "cuda": "13.0",
+  "dtype": "float16",
+  "audio_seconds": 6.3,
+  "weights_sha256": "42249c44fe89c21611ef8b18c0649d9eff61e5b9b6ed2cfaabf4291125177395",
+  "scope": "warm CUDA, 5 timed repetitions; repeated identical sample, excludes audio decoding and VAD",
+  "profiles": [
+    {
+      "batch": 1,
+      "beams": 5,
+      "median_ms": 548.06,
+      "rtfx": 11.5,
+      "peak_vram_mib": 4188.5,
+      "reference_exact": true
+    },
+    {
+      "batch": 4,
+      "beams": 5,
+      "median_ms": 1468.61,
+      "rtfx": 17.16,
+      "peak_vram_mib": 7947.7,
+      "reference_exact": true
+    },
+    {
+      "batch": 1,
+      "beams": 1,
+      "median_ms": 258.94,
+      "rtfx": 24.33,
+      "peak_vram_mib": 3200.9,
+      "reference_exact": true
+    },
+    {
+      "batch": 4,
+      "beams": 1,
+      "median_ms": 453.56,
+      "rtfx": 55.56,
+      "peak_vram_mib": 3942.4,
+      "reference_exact": true
+    }
+  ]
+}

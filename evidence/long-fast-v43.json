@@ -1,0 +1,27 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "seconds": 540,
+  "scope": "warm single run, FFmpeg and pipeline included",
+  "settings": {
+    "beams": 1,
+    "chunk_s": 30,
+    "stride_s": 4,
+    "timestamps": false
+  },
+  "results": [
+    {
+      "batch": 8,
+      "elapsed_s": 4.661936814984074,
+      "rtfx": 115.83168572005727,
+      "words": 755,
+      "peak_mib": 5109.92138671875
+    },
+    {
+      "batch": 12,
+      "elapsed_s": 3.910383331007324,
+      "rtfx": 138.09387834642152,
+      "words": 755,
+      "peak_mib": 6120.31201171875
+    }
+  ]
+}

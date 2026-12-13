@@ -1,0 +1,34 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "seconds": 540.0,
+  "profiles": [
+    {
+      "batch": 8,
+      "elapsed_s": [
+        4.814935800997773,
+        4.971700726018753,
+        4.5177419259853195
+      ],
+      "rtfx": 112.15102803408068,
+      "output_words": 536,
+      "peak_vram_mib": 5102.3193359375
+    },
+    {
+      "batch": 12,
+      "elapsed_s": [
+        3.9214889550057705,
+        3.844766932015773,
+        3.834507425985066
+      ],
+      "rtfx": 140.4506461765898,
+      "output_words": 536,
+      "peak_vram_mib": 6115.06201171875
+    }
+  ],
+  "scope": "warm; FFmpeg and pipeline included; no diarization or timestamps",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0",
+  "model": "openai/whisper-large-v3",
+  "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+  "input_sha256": "ebfde514007fc6ff9e149d8bd4f50780407de24006b72d3b3ee0f7782b6f190a"
+}

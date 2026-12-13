@@ -1,0 +1,11 @@
+Whisper Large-v3 Turkish · V43
+
+Fine-tuned from TurkMedSTT Turkish General M1, revision
+ec03ccfcedc0cc1c553b47a607086f2bd7a386b2, distributed under Apache-2.0.
+https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general
+
+OpenAI Whisper is upstream of TurkMedSTT. Its MIT notice is retained in
+OPENAI-MIT-LICENSE.txt. Copyright (c) 2022 OpenAI.
+
+Local changes include V43 fine-tuning and a 150-step formatting adaptation.
+The sample audio is attributed separately in SAMPLE_ATTRIBUTION.md.

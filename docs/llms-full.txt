@@ -1,0 +1,14 @@
+# Whisper Large-v3 Turkish · V43
+
+Turkish ASR for local transcription and subtitles. The checkpoint is V43 step 1800 plus the 150-step formatting adaptation from TurkMedSTT Turkish General M1. Architecture: 32 encoder layers, 32 decoder layers, 128 mel bins. FP16 Safetensors SHA-256: 42249c44fe89c21611ef8b18c0649d9eff61e5b9b6ed2cfaabf4291125177395. License: Apache-2.0. Upstream OpenAI MIT notice is retained.
+
+On 846 Turkish μ-Bench clips (50 conversations), local Turkish v7 scoring gave 16.434% WER, 5.689% CER and 14.280 KDHO. TurkMedSTT General control: 15.639% WER and 5.343% CER. V41 Turbo: 17.602% WER and 6.038% CER. Under the matched local v7 run, the original OpenAI Large-v3 Turbo scored 28.618% WER and 13.589% CER. The local FLEURS Turkish test WER was 5.441%.
+
+Use the full Safetensors checkpoint with Transformers, or the CTranslate2, GGML, and MLX conversions from the full local package. The local multipart endpoint is /v1/audio/transcriptions. Its model ID is whisper-tr-large-v3-v43, language tr. OpenCode, MCP, OBS LocalVocal, Open WebUI, Home Assistant, Pipecat, LiveKit, WhisperX, Handy, OpenWhispr, WebGPU and .NET recipes are in docs/integrations.
+
+V43 long-audio throughput: 138.09× on RTX 5070 Ti and 100.69× on RTX 4070 SUPER, using 540 seconds of Turkish audio under the documented FP16/SDPA profile.
+
+Model: https://huggingface.co/darkem0/whisper-large-v3-turkish-v43
+Code and evaluation protocol: https://github.com/Darkem0/whisper-large-v3-turkish-v43
+
+Maintainer: Emre Aslan · https://www.linkedin.com/in/emre-aslan-626584223/

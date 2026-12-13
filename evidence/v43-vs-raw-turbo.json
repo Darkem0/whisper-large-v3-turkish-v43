@@ -1,0 +1,47 @@
+{
+  "KDHO": {
+    "candidate": 14.280337134853943,
+    "control": 25.69077631052421,
+    "difference_pp": -11.41043917567027,
+    "ci95": [
+      -14.358017493351168,
+      -8.98892946372615
+    ]
+  },
+  "CER_v7": {
+    "candidate": 5.689100153434219,
+    "control": 13.58945816661151,
+    "difference_pp": -7.900358013177292,
+    "ci95": [
+      -9.992438032684525,
+      -6.135199437182466
+    ]
+  },
+  "WER_v7": {
+    "candidate": 16.434133679428943,
+    "control": 28.61778066190785,
+    "difference_pp": -12.18364698247891,
+    "ci95": [
+      -15.307850184964789,
+      -9.65767016380221
+    ]
+  },
+  "n": 846,
+  "conversations": 50,
+  "candidate_critical": {
+    "critical_meaning_clip": 148,
+    "number_amount_order_err": 46,
+    "neg_polarity_err": 28,
+    "I": 207,
+    "phone_count": 112,
+    "phone_exact": 96
+  },
+  "control_critical": {
+    "critical_meaning_clip": 251,
+    "number_amount_order_err": 105,
+    "neg_polarity_err": 53,
+    "I": 157,
+    "phone_count": 112,
+    "phone_exact": 93
+  }
+}

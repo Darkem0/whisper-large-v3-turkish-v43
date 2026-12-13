@@ -1,0 +1,18 @@
+{
+  "release": "v43-format-rc1",
+  "architecture": "Whisper Large-v3",
+  "encoder_layers": 32,
+  "decoder_layers": 32,
+  "base_model": "turkmedstt/whisper-large-v3-turkish-general",
+  "base_revision": "ec03ccfcedc0cc1c553b47a607086f2bd7a386b2",
+  "weights_sha256": "42249c44fe89c21611ef8b18c0649d9eff61e5b9b6ed2cfaabf4291125177395",
+  "proposed_hf_repo": "darkem0/whisper-large-v3-turkish-v43",
+  "github_owner": "Darkem0",
+  "published": false,
+  "github_repo": "whisper-large-v3-turkish-v43",
+  "license": "apache-2.0",
+  "checkpoint": "V43 step-1800 + formatting LoRA step-150",
+  "approval_required": false,
+  "linkedin_url": "https://www.linkedin.com/in/emre-aslan-626584223/",
+  "author": "Emre Aslan"
+}

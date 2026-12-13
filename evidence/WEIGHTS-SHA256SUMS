@@ -1,0 +1,4 @@
+42249c44fe89c21611ef8b18c0649d9eff61e5b9b6ed2cfaabf4291125177395  model/model.safetensors
+270b5a04e92c094f8a5ffa6574f3b20b86ee5edc028559581ac4b851d5eb017e  formats/linux/ct2-fp16/model.bin
+9f5404e9f2d56d048ada6054ca9c33b47e51b5275d539f04a76b122e47b3490c  formats/linux/ggml/ggml-model.bin
+a27a454e971632e2556a09b23b280eacb3daa9302591924a30ea1eae8c4c25f2  formats/apple/mlx-fp16/weights.safetensors

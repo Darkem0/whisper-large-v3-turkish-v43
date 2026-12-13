@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<title>Whisper Large-v3 Turkish V43 · WebGPU</title>
+<h1>Whisper Large-v3 Turkish V43 · WebGPU</h1>
+<label>Ses kaydı <input type="file" id="audio" accept="audio/*"></label>
+<button id="run">Metne dök</button>
+<pre id="result" role="status"></pre>
+<script type="module">
+import { env, pipeline } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1'
+env.allowRemoteModels = false
+env.localModelPath = '../../formats/'
+const audio = document.querySelector('#audio')
+const output = document.querySelector('#result')
+const run = document.querySelector('#run')
+let engine
+run.onclick = async () => {
+  if (!audio.files.length) return
+  run.disabled = true
+  let url
+  try {
+    if (!navigator.gpu) throw new Error('WebGPU destekleyen bir tarayıcı ve HTTPS veya localhost gerekiyor.')
+    output.textContent = 'Model yükleniyor…'
+    engine ??= await pipeline('automatic-speech-recognition', 'webgpu-fp32', {
+      device: 'webgpu', dtype: 'fp32', use_external_data_format: true,
+    })
+    url = URL.createObjectURL(audio.files[0])
+    output.textContent = (await engine(url, { language: 'turkish', task: 'transcribe', chunk_length_s: 30, stride_length_s: 5 })).text
+  } catch (error) {
+    output.textContent = error.message
+  } finally {
+    if (url) URL.revokeObjectURL(url)
+    run.disabled = false
+  }
+}
+</script>
+</html>

@@ -1,0 +1,17 @@
+services:
+  wyoming-whisper-tr:
+    image: rhasspy/wyoming-whisper:3.3.1
+    ports:
+      - "${WYOMING_BIND_IP:-127.0.0.1}:10300:10300"
+    volumes:
+      - ../../formats/linux/ct2-fp16:/v43:ro
+    command:
+      - --model
+      - /v43
+      - --language
+      - tr
+      - --beam-size
+      - "5"
+      - --compute-type
+      - float32
+      - --local-files-only

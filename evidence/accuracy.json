@@ -1,0 +1,495 @@
+{
+  "protocol": {
+    "mu_bench_clips": 846,
+    "conversation_clusters": 50,
+    "normalizer": "tr-v7",
+    "kdho_version": "0.1.1",
+    "beam": 5,
+    "length_penalty": 1.15,
+    "batch": 4,
+    "scope": "development evaluation; not official Sierra UER",
+    "model": "V43 step-1800 + formatting LoRA step-150",
+    "base_model": "turkmedstt/whisper-large-v3-turkish-general",
+    "base_revision": "ec03ccfcedc0cc1c553b47a607086f2bd7a386b2",
+    "decoder_layers": 32,
+    "weights_sha256": "42249c44fe89c21611ef8b18c0649d9eff61e5b9b6ed2cfaabf4291125177395"
+  },
+  "candidate_vs_MedSTT": {
+    "KDHO": {
+      "candidate": 14.280337134853943,
+      "control": 13.606317527010802,
+      "difference_pp": 0.6740196078431402,
+      "ci95": [
+        0.14900602940105495,
+        1.221370851758997
+      ]
+    },
+    "CER_v7": {
+      "candidate": 5.689100153434219,
+      "control": 5.3431210325220375,
+      "difference_pp": 0.34597912091218147,
+      "ci95": [
+        0.05059271021547646,
+        0.6504751518833317
+      ]
+    },
+    "WER_v7": {
+      "candidate": 16.434133679428943,
+      "control": 15.63919532770928,
+      "difference_pp": 0.7949383517196625,
+      "ci95": [
+        0.1613074314587819,
+        1.4673831700110942
+      ]
+    },
+    "n": 846,
+    "conversations": 50,
+    "candidate_critical": {
+      "critical_meaning_clip": 148,
+      "number_amount_order_err": 46,
+      "neg_polarity_err": 28,
+      "I": 207,
+      "phone_count": 112,
+      "phone_exact": 96
+    },
+    "control_critical": {
+      "critical_meaning_clip": 148,
+      "number_amount_order_err": 44,
+      "neg_polarity_err": 29,
+      "I": 167,
+      "phone_count": 112,
+      "phone_exact": 97,
+      "english_injection_proxy": 1
+    }
+  },
+  "candidate_vs_original_V43": {
+    "dev_wer": {
+      "macro": {
+        "candidate_wer": 16.875600422075763,
+        "baseline_wer": 16.883412911660848,
+        "diff_pp": -0.007812489585087045,
+        "ci95": [
+          -0.031226315978933248,
+          0.015177962876019274
+        ]
+      },
+      "panels": {
+        "MU_Bench_TR_846": {
+          "n": 846,
+          "clusters": 50,
+          "candidate_wer": 16.434133679428943,
+          "baseline_wer": 16.499026606099935,
+          "diff_pp": -0.06489292667099286,
+          "ci95": [
+            -0.15050448176224762,
+            0.0
+          ]
+        },
+        "RTT_P02_V35_BLIND": {
+          "n": 173,
+          "clusters": 1,
+          "candidate_wer": 26.16984402079723,
+          "baseline_wer": 26.16984402079723,
+          "diff_pp": 0.0,
+          "ci95": null
+        },
+        "RTT_P05_SHIFT_ONLY_177": {
+          "n": 177,
+          "clusters": 1,
+          "candidate_wer": 27.818930041152264,
+          "baseline_wer": 27.818930041152264,
+          "diff_pp": 0.0,
+          "ci95": null
+        },
+        "RUEG_dipl_dev_speaker_holdout_46": {
+          "n": 46,
+          "clusters": 21,
+          "candidate_wer": 30.18348623853211,
+          "baseline_wer": 30.18348623853211,
+          "diff_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "TURKSPEAK_67": {
+          "n": 268,
+          "clusters": 56,
+          "candidate_wer": 12.58445945945946,
+          "baseline_wer": 12.647804054054054,
+          "diff_pp": -0.0633445945945946,
+          "ci95": [
+            -0.15848309537595923,
+            0.021514629948364887
+          ]
+        },
+        "FLEURS_V38_BLIND_102": {
+          "n": 102,
+          "clusters": 62,
+          "candidate_wer": 5.370985603543743,
+          "baseline_wer": 5.370985603543743,
+          "diff_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "P4_natural_WB_203": {
+          "n": 100,
+          "clusters": 100,
+          "candidate_wer": 13.588995414756148,
+          "baseline_wer": 13.588995414756148,
+          "diff_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "P4_phone_8k_203": {
+          "n": 100,
+          "clusters": 100,
+          "candidate_wer": 16.590245935806585,
+          "baseline_wer": 16.50687786577741,
+          "diff_pp": 0.08336807002917883,
+          "ci95": [
+            0.0,
+            0.2120463542628152
+          ]
+        },
+        "V22_final_WB_250": {
+          "n": 221,
+          "clusters": 221,
+          "candidate_wer": 13.258110014104373,
+          "baseline_wer": 13.27574047954866,
+          "diff_pp": -0.01763046544428773,
+          "ci95": [
+            -0.11385469544862334,
+            0.058862651343599776
+          ]
+        }
+      }
+    },
+    "global_wer": {
+      "FLEURS-743": {
+        "n": 743,
+        "clusters": 329,
+        "candidate_wer": 5.441438648166809,
+        "baseline_wer": 5.44918998527246,
+        "diff_pp": -0.007751337105650725,
+        "ci95": [
+          -0.023982924217793897,
+          0.0
+        ]
+      },
+      "FLEURS-641": {
+        "n": 641,
+        "clusters": 272,
+        "candidate_wer": 5.434880576836413,
+        "baseline_wer": 5.443893645786391,
+        "diff_pp": -0.009013068949977467,
+        "ci95": [
+          -0.02839161749348581,
+          0.0
+        ]
+      },
+      "MediaSpeech-252": {
+        "n": 252,
+        "clusters": 252,
+        "candidate_wer": 7.483552631578948,
+        "baseline_wer": 7.456140350877193,
+        "diff_pp": 0.027412280701754384,
+        "ci95": [
+          0.0,
+          0.06913740717204563
+        ]
+      }
+    },
+    "holdout": {
+      "RTT_p01": {
+        "n": 160,
+        "clusters": 1,
+        "candidate_wer": 30.50345508390918,
+        "baseline_wer": 30.50345508390918,
+        "diff_pp": 0.0,
+        "ci95": null
+      },
+      "RTT_p06": {
+        "n": 296,
+        "clusters": 1,
+        "candidate_wer": 35.8294930875576,
+        "baseline_wer": 35.8678955453149,
+        "diff_pp": -0.03840245775729647,
+        "ci95": null
+      },
+      "SpeechMassive": {
+        "n": 1892,
+        "clusters": 71,
+        "candidate_wer": 10.50854191497815,
+        "baseline_wer": 10.458879618593564,
+        "diff_pp": 0.049662296384584824,
+        "ci95": [
+          -0.00999707587723683,
+          0.12714129244880992
+        ]
+      }
+    },
+    "Dev2033": {
+      "candidate": {
+        "punctuation_f1": 35.052111903455845,
+        "terminal_punctuation_f1": 72.22222222222223,
+        "initial_case_accuracy": 88.87721542115841,
+        "counts": {
+          "ref_marks": 4663,
+          "hyp_marks": 2629,
+          "ref_terminal": 1753,
+          "hyp_terminal": 1019,
+          "correct_terminal": 1001,
+          "correct_marks": 1278,
+          "case_total": 21892,
+          "case_match": 19457
+        },
+        "formatting": {
+          "nonempty": 2031,
+          "all_lowercase": 980,
+          "terminal_punctuation": 1017,
+          "numeric_reference": 885,
+          "numeric_values_preserved": 712,
+          "numeric_values_preserved_with_at_least_one_digit": 14
+        },
+        "critical": {
+          "critical_meaning_clip": 631,
+          "number_amount_order_err": 230,
+          "neg_polarity_err": 74,
+          "I": 836,
+          "phone_count": 204,
+          "phone_exact": 131,
+          "english_injection_proxy": 1
+        }
+      },
+      "control": {
+        "punctuation_f1": 34.921070693205216,
+        "terminal_punctuation_f1": 72.0837847598411,
+        "initial_case_accuracy": 88.8736577564542,
+        "counts": {
+          "ref_marks": 4663,
+          "hyp_marks": 2622,
+          "ref_terminal": 1753,
+          "hyp_terminal": 1016,
+          "correct_terminal": 998,
+          "correct_marks": 1272,
+          "case_total": 21885,
+          "case_match": 19450
+        },
+        "formatting": {
+          "nonempty": 2031,
+          "all_lowercase": 982,
+          "terminal_punctuation": 1014,
+          "numeric_reference": 885,
+          "numeric_values_preserved": 712,
+          "numeric_values_preserved_with_at_least_one_digit": 14
+        },
+        "critical": {
+          "critical_meaning_clip": 633,
+          "number_amount_order_err": 230,
+          "neg_polarity_err": 75,
+          "I": 835,
+          "phone_count": 204,
+          "phone_exact": 131,
+          "english_injection_proxy": 1
+        }
+      }
+    },
+    "MU-Bench": {
+      "candidate": {
+        "punctuation_f1": 38.22296730930427,
+        "terminal_punctuation_f1": 84.15374241402563,
+        "initial_case_accuracy": 80.42463835744283,
+        "counts": {
+          "ref_marks": 1712,
+          "hyp_marks": 1867,
+          "ref_terminal": 846,
+          "hyp_terminal": 637,
+          "correct_terminal": 624,
+          "correct_marks": 684,
+          "case_total": 4286,
+          "case_match": 3447
+        },
+        "formatting": {
+          "nonempty": 846,
+          "all_lowercase": 175,
+          "terminal_punctuation": 635,
+          "numeric_reference": 295,
+          "numeric_values_preserved": 257,
+          "numeric_values_preserved_with_at_least_one_digit": 4
+        },
+        "critical": {
+          "critical_meaning_clip": 148,
+          "number_amount_order_err": 46,
+          "neg_polarity_err": 28,
+          "I": 207,
+          "phone_count": 112,
+          "phone_exact": 96
+        }
+      },
+      "control": {
+        "punctuation_f1": 38.13251327928432,
+        "terminal_punctuation_f1": 84.07557354925775,
+        "initial_case_accuracy": 80.4342750408592,
+        "counts": {
+          "ref_marks": 1712,
+          "hyp_marks": 1865,
+          "ref_terminal": 846,
+          "hyp_terminal": 636,
+          "correct_terminal": 623,
+          "correct_marks": 682,
+          "case_total": 4283,
+          "case_match": 3445
+        },
+        "formatting": {
+          "nonempty": 846,
+          "all_lowercase": 175,
+          "terminal_punctuation": 634,
+          "numeric_reference": 295,
+          "numeric_values_preserved": 257,
+          "numeric_values_preserved_with_at_least_one_digit": 4
+        },
+        "critical": {
+          "critical_meaning_clip": 149,
+          "number_amount_order_err": 46,
+          "neg_polarity_err": 29,
+          "I": 208,
+          "phone_count": 112,
+          "phone_exact": 96
+        }
+      }
+    },
+    "Global995": {
+      "candidate": {
+        "punctuation_f1": 73.30913889805345,
+        "terminal_punctuation_f1": 98.77883310719132,
+        "initial_case_accuracy": 98.12349302861935,
+        "counts": {
+          "ref_marks": 1655,
+          "hyp_marks": 1376,
+          "ref_terminal": 743,
+          "hyp_terminal": 731,
+          "correct_terminal": 728,
+          "correct_marks": 1111,
+          "case_total": 19078,
+          "case_match": 18720
+        },
+        "formatting": {
+          "nonempty": 995,
+          "all_lowercase": 269,
+          "terminal_punctuation": 731,
+          "numeric_reference": 567,
+          "numeric_values_preserved": 523,
+          "numeric_values_preserved_with_at_least_one_digit": 24
+        },
+        "critical": {
+          "critical_meaning_clip": 294,
+          "number_amount_order_err": 58,
+          "neg_polarity_err": 18,
+          "I": 230,
+          "phone_count": 35,
+          "phone_exact": 29
+        }
+      },
+      "control": {
+        "punctuation_f1": 73.24966974900924,
+        "terminal_punctuation_f1": 98.77883310719132,
+        "initial_case_accuracy": 98.134074112899,
+        "counts": {
+          "ref_marks": 1655,
+          "hyp_marks": 1373,
+          "ref_terminal": 743,
+          "hyp_terminal": 731,
+          "correct_terminal": 728,
+          "correct_marks": 1109,
+          "case_total": 19079,
+          "case_match": 18723
+        },
+        "formatting": {
+          "nonempty": 995,
+          "all_lowercase": 269,
+          "terminal_punctuation": 731,
+          "numeric_reference": 567,
+          "numeric_values_preserved": 523,
+          "numeric_values_preserved_with_at_least_one_digit": 24
+        },
+        "critical": {
+          "critical_meaning_clip": 294,
+          "number_amount_order_err": 58,
+          "neg_polarity_err": 17,
+          "I": 230,
+          "phone_count": 35,
+          "phone_exact": 29
+        }
+      }
+    },
+    "FLEURS-743": {
+      "candidate": {
+        "punctuation_f1": 73.30913889805345,
+        "terminal_punctuation_f1": 98.77883310719132,
+        "initial_case_accuracy": 97.03985447329254,
+        "counts": {
+          "ref_marks": 1655,
+          "hyp_marks": 1376,
+          "ref_terminal": 743,
+          "hyp_terminal": 731,
+          "correct_terminal": 728,
+          "correct_marks": 1111,
+          "case_total": 12094,
+          "case_match": 11736
+        },
+        "formatting": {
+          "nonempty": 743,
+          "all_lowercase": 17,
+          "terminal_punctuation": 731,
+          "numeric_reference": 408,
+          "numeric_values_preserved": 386,
+          "numeric_values_preserved_with_at_least_one_digit": 24
+        },
+        "critical": {
+          "critical_meaning_clip": 173,
+          "number_amount_order_err": 32,
+          "neg_polarity_err": 4,
+          "I": 97,
+          "phone_count": 16,
+          "phone_exact": 12
+        }
+      },
+      "control": {
+        "punctuation_f1": 73.24966974900924,
+        "terminal_punctuation_f1": 98.77883310719132,
+        "initial_case_accuracy": 97.05614818490035,
+        "counts": {
+          "ref_marks": 1655,
+          "hyp_marks": 1373,
+          "ref_terminal": 743,
+          "hyp_terminal": 731,
+          "correct_terminal": 728,
+          "correct_marks": 1109,
+          "case_total": 12093,
+          "case_match": 11737
+        },
+        "formatting": {
+          "nonempty": 743,
+          "all_lowercase": 17,
+          "terminal_punctuation": 731,
+          "numeric_reference": 408,
+          "numeric_values_preserved": 386,
+          "numeric_values_preserved_with_at_least_one_digit": 24
+        },
+        "critical": {
+          "critical_meaning_clip": 174,
+          "number_amount_order_err": 32,
+          "neg_polarity_err": 4,
+          "I": 97,
+          "phone_count": 16,
+          "phone_exact": 12
+        }
+      }
+    }
+  }
+}

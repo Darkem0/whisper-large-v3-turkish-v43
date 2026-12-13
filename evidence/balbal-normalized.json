@@ -1,0 +1,87 @@
+{
+  "protocol": "balbal-normalizer metrics_v2; use Balbal archive references for every run",
+  "scoring_git_revision": "9aa40b935253d94f6f3e548daa03d5eba75d78dd",
+  "reference_archive_revision": "c5d5d0d5c32e45d93e9ada1d5a95a985e18fadd1",
+  "panels": {
+    "mu_bench_tr": {
+      "clips": 846,
+      "exact_local_references": {
+        "V43 formatting": 846,
+        "MedSTT": 846,
+        "V41 Turbo": 846
+      },
+      "results": {
+        "balbal-v2-manas": {
+          "wer": 0.08059745637385389,
+          "cer": 0.042135894078277315,
+          "word_errors": 545,
+          "reference_words": 6762
+        },
+        "balbal-v2": {
+          "wer": 0.09050576752440107,
+          "cer": 0.04859595518696348,
+          "word_errors": 612,
+          "reference_words": 6762
+        },
+        "V43 formatting": {
+          "wer": 0.10994221366128315,
+          "cer": 0.04908011178388449,
+          "word_errors": 742,
+          "reference_words": 6749
+        },
+        "MedSTT": {
+          "wer": 0.10438258809594314,
+          "cer": 0.04761766161189859,
+          "word_errors": 705,
+          "reference_words": 6754
+        },
+        "V41 Turbo": {
+          "wer": 0.11109463067339069,
+          "cer": 0.050225651477653226,
+          "word_errors": 749,
+          "reference_words": 6742
+        }
+      }
+    },
+    "fleurs_tr_test": {
+      "clips": 743,
+      "exact_local_references": {
+        "V43 formatting": 743,
+        "MedSTT": 743,
+        "V41 Turbo": 743
+      },
+      "results": {
+        "balbal-v2-manas": {
+          "wer": 0.040587611691655305,
+          "cer": 0.012077670305518406,
+          "word_errors": 536,
+          "reference_words": 13206
+        },
+        "balbal-v2": {
+          "wer": 0.05216535433070866,
+          "cer": 0.015228952633706886,
+          "word_errors": 689,
+          "reference_words": 13208
+        },
+        "V43 formatting": {
+          "wer": 0.04148686501627678,
+          "cer": 0.014596421388733388,
+          "word_errors": 548,
+          "reference_words": 13209
+        },
+        "MedSTT": {
+          "wer": 0.04272079987880624,
+          "cer": 0.015385412886838421,
+          "word_errors": 564,
+          "reference_words": 13202
+        },
+        "V41 Turbo": {
+          "wer": 0.04443603330809993,
+          "cer": 0.014368650217706821,
+          "word_errors": 587,
+          "reference_words": 13210
+        }
+      }
+    }
+  }
+}
